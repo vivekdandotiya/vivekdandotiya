@@ -1,3 +1,16 @@
+<h1 align="center">
+  Hi 👋 I'm Vivek
+</h1>
+
+<h3 align="center">
+  Full-Stack Developer | UI/UX Designer | Creative Technologist
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=750&lines=Full+Stack+Web+Developer;Frontend+%7C+Backend+%7C+Database;React+%7C+Node+%7C+MongoDB;Clean+Code+%7C+Scalable+Apps;UI%2FUX+as+a+Plus" />
+</p>
+
+
 # 💫 About Me: 
 🔭 Currently building impactful Full Stack Applications<br><br>🌱 Exploring Spring Boot, Microservices, and Modern Software Architecture<br><br>👨‍💻 Passionate about Web Development, UI/UX Design, and Product Thinking<br><br>🎯 Focused on writing clean code and creating meaningful user experiences<br><br>🤝 Open to collaborations, internships, and open-source contributions<br><br>💬 Ask me about React, Node.js, JavaScript, MongoDB, Laravel, and Figma<br><br>⚡ Fun fact: Every project teaches me something new, and that's what keeps me coding
 
